@@ -24,9 +24,9 @@
 ## 1. 安装与快捷入口
 
 - **Chrome 应用商店**：[点击前往安装](https://chromewebstore.google.com/detail/marksmith/mjfljdhpmneebmbapfbgadaaedgkebjk)（或在商店搜索 `Marksmith`）
-- **打开侧边栏快捷键**：
-  - macOS：`Command + Shift + B`
-  - Windows / Linux：`Ctrl + Shift + B`
+- **打开侧边栏**：
+  - 点击浏览器右上角 Marksmith 扩展图标即可随时呼出侧边栏
+  - 如需绑定键盘快捷键，可在浏览器地址栏打开 `chrome://extensions/shortcuts` 自定义（注意 `Command/Ctrl + Shift + B` 为 Chrome 原生书签栏保留键，建议改设如 `Alt + Shift + M`）
 - **右键菜单快捷操作**：
   - 任意网页或扩展图标右键 -> `添加当前页书签`
   - 扩展图标右键 -> `保存所有标签页`（可在设置中开启在网页右键菜单同步显示）

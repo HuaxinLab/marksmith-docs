@@ -8,7 +8,7 @@
 
 ## 1. Quick Start
 - Install from the [Chrome Web Store](https://chromewebstore.google.com/detail/marksmith/mjfljdhpmneebmbapfbgadaaedgkebjk) (search `Marksmith`).
-- Shortcut to open Side Panel: `Command + Shift + B` (macOS) / `Ctrl + Shift + B` (Windows/Linux).
+- Open the Side Panel by clicking the Marksmith toolbar icon (you can bind a custom keyboard shortcut at `chrome://extensions/shortcuts`).
 - Right-click context menu: **Bookmark Current Page** and **Save All Tabs**.
 
 ## 2. Core Features
