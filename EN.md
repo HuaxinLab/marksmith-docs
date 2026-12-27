@@ -16,7 +16,7 @@
 - **Tab Session Snapshots**: Save all tabs in the current window in one click, restore full sessions or single tabs anytime, and star important sessions.
 - **Dead-Link Checker & Whitelist**: Requests optional host permission on demand, runs concurrent checks, and supports domain-level whitelisting (including subdomains).
 - **Duplicate Checker**: Detect duplicates with configurable rules (case, `www.`, trailing slash, `#hash`, query params) and clean up safely.
-- **Opt-In Minimalist New Tab (Off by Default)**: Enable via **Settings -> Appearance -> Enable Custom New Tab**. Includes Bing daily wallpaper (click refresh to rotate recent 8 days), Picsum random wallpapers, built-in gradients, clock, weather, shortcut groups, Spotlight search (`Tab` switches bookmark/web search), and full offline fallback.
+- **Opt-In Minimalist New Tab (Off by Default — Built for Fast Navigation)**: Enable via **Settings -> Appearance -> Enable Custom New Tab**. Click the center icon (or press `⌘K` / `Ctrl+K`) to fuzzy search across bookmark titles, keywords, URLs, tags, and **folder names** (`Tab` switches to web search). Create and drag-sort custom shortcut groups at the bottom for frequent sites, with Bing/Picsum wallpapers and full offline fallback.
 - **Labs (Experimental, Off by Default)**: Enable **Settings -> Labs** and bring your own API key (OpenAI, DeepSeek, Kimi, Zhipu, MiniMax, Gemini, or custom OpenAI-compatible endpoints) to try AI bookmark Q&A and **AI Batch Tag Suggestions**.
 
 ## 3. Privacy & Backup
